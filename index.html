@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Divya Gowda | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div id="cursor-orb"></div>
+  <div id="cursor-trail"></div>
+  <div id="cursor-glow"></div>
+
+  <!-- Navbar -->
+  <nav id="navbar">
+    <div class="nav-logo">DG<span class="dot">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#home" class="nav-link magnetic">Home</a></li>
+      <li><a href="#about" class="nav-link magnetic">About</a></li>
+      <li><a href="#skills" class="nav-link magnetic">Skills</a></li>
+      <li><a href="#projects" class="nav-link magnetic">Projects</a></li>
+      <li><a href="#certifications" class="nav-link magnetic">Certs</a></li>
+      <li><a href="#hackathons" class="nav-link magnetic">Hackathons</a></li>
+      <li><a href="#contact" class="nav-link magnetic">Contact</a></li>
+    </ul>
+    <div class="nav-toggle" id="nav-toggle"><i class="fas fa-bars"></i></div>
+  </nav>
+
+  <!-- ════════════════════ HERO SECTION ════════════════════ -->
+  <section id="home">
+    <div class="particles" id="particles"></div>
+    <div class="grid-overlay"></div>
+    <div class="bg-blobs">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-text" data-aos="left">
+        <div class="status-badge">
+          <span class="pulse-dot"></span>
+          Available for Internships
+        </div>
+        <p class="greeting">Hello, I'm</p>
+        <h1 class="hero-name">Divya<br/><span class="name-accent">Gowda</span></h1>
+        <div class="typing-wrapper">
+          <span class="typing-prefix">I am a </span>
+          <span id="typed-text" class="typed"></span>
+          <span class="cursor-blink">|</span>
+        </div>
+        <p class="hero-intro">Passionate about building modern, animated,<br/>and user-friendly digital experiences.</p>
+        <div class="hero-buttons">
+          <a href="#projects" class="btn-primary magnetic">
+            <span><i class="fas fa-rocket"></i> View Projects</span>
+          </a>
+          <a href="resume.pdf" class="btn-secondary magnetic" download>
+            <span><i class="fas fa-file-alt"></i> Download Resume</span>
+          </a>
+        </div>
+        <div class="social-icons">
+          <a href="https://github.com/divyacgowda" class="social-icon magnetic" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/divya-gowda-65923736a?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="social-icon magnetic" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+          <a href="https://mail.google.com/mail/?view=cm&fs=1&to=divyagowda46804@gmail.com&su=Portfolio%20Contact&body=Hello%20Divya,"
+          target="_blank"
+          class="social-icon magnetic">
+          <i class="fas fa-envelope"></i>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image" data-aos="right">
+        <div class="image-glow-ring"></div>
+        <div class="glass-card-photo">
+          <div class="photo-placeholder">
+            <i class="fas fa-user-circle"></i>
+            <!-- <p>Your Photo Here</p> -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <span>Scroll Down</span>
+      <div class="scroll-arrow">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ ABOUT SECTION ════════════════════ -->
+  <section id="about">
+    <div class="section-bg-glow"></div>
+    <div class="section-label">ABOUT ME</div>
+    <h2 class="section-heading reveal">Turning ideas into interactive<br/><span class="grad-text">digital experiences</span></h2>
+
+    <div class="about-grid">
+      <div class="about-image-col reveal-left">
+        <div class="about-img-wrap">
+          <div class="about-img-glow"></div>
+          <div class="about-glass-card">
+            <div class="photo-placeholder about-photo">
+              <!-- <i class="fas fa-user-circle"></i> -->
+              <!-- <p>Your Photo Here</p> -->
+            </div>
+          </div>
+          <div class="deco-shape s1"></div>
+          <div class="deco-shape s2"></div>
+        </div>
+      </div>
+
+      <div class="about-text-col reveal-right">
+        <p class="about-para">I'm a <span class="highlight">Computer Science Engineering</span> student passionate about frontend development, UI/UX design, and building modern web experiences.</p>
+        <p class="about-para">I enjoy creating interactive websites that combine <span class="highlight">clean design</span> with smooth animations and user-friendly interfaces.</p>
+        <p class="about-para">My goal is to become a skilled full-stack developer who bridges the gap between <span class="highlight">design and technology</span>.</p>
+
+        <div class="about-cards">
+          <div class="about-card reveal-card magnetic">
+            <i class="fas fa-graduation-cap"></i>
+            <span>CSE Student</span>
+          </div>
+          <div class="about-card reveal-card magnetic">
+            <i class="fas fa-code"></i>
+            <span>Frontend Dev</span>
+          </div>
+          <div class="about-card reveal-card magnetic">
+            <i class="fas fa-palette"></i>
+            <span>UI/UX Learner</span>
+          </div>
+          <div class="about-card reveal-card magnetic">
+            <i class="fas fa-robot"></i>
+            <span>AI Enthusiast</span>
+          </div>
+        </div>
+
+        <div class="about-stats">
+          <div class="stat"><span class="stat-num" data-target="2">0</span><span class="stat-label">Projects</span></div>
+          <div class="stat"><span class="stat-num" data-target="2">0</span><span class="stat-label">Certifications</span></div>
+          <div class="stat"><span class="stat-num" data-target="3">0</span><span class="stat-label">Hackathons</span></div>
+        </div>
+
+        <button class="btn-education magnetic" id="edu-btn">
+          <i class="fas fa-university"></i> View Education
+        </button>
+      </div>
+    </div>
+
+    <!-- Education Panel -->
+    <div id="edu-panel" class="edu-panel-overlay">
+      <div class="edu-panel-box">
+        <button class="edu-close" id="edu-close"><i class="fas fa-times"></i></button>
+        <div class="edu-header">
+          <i class="fas fa-graduation-cap edu-icon"></i>
+          <div>
+            <h3>Education</h3>
+            <p class="edu-sub">Academic Journey</p>
+          </div>
+        </div>
+        <div class="edu-cards">
+          <div class="edu-info-card">
+            <div class="edu-card-label"><i class="fas fa-university"></i> College</div>
+            <div class="edu-card-val">AMC ENGINEERING COLLEGE</div>
+          </div>
+          <div class="edu-info-card">
+            <div class="edu-card-label"><i class="fas fa-scroll"></i> Degree</div>
+            <div class="edu-card-val">B.E. Computer Science & Engineering</div>
+          </div>
+          <div class="edu-info-card">
+            <div class="edu-card-label"><i class="fas fa-calendar-alt"></i> Duration</div>
+            <div class="edu-card-val">2024 – 2028</div>
+          </div>
+          <div class="edu-info-card">
+            <div class="edu-card-label"><i class="fas fa-book-open"></i> Coursework</div>
+            <div class="edu-card-val">DSA, DBMS, OS, Web Dev, AI/ML, Computer Networks</div>
+          </div>
+          <div class="edu-info-card">
+            <div class="edu-card-label"><i class="fas fa-trophy"></i>Current CGPA</div>
+            <div class="edu-card-val">8.51</div>
+          </div>
+          <div class="edu-info-card">
+            <div class="edu-card-label"><i class="fas fa-tools"></i> Skills Learned</div>
+            <div class="edu-card-val">HTML · CSS · JavaScript · Python · SQL · React</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ SKILLS SECTION ════════════════════ -->
+  <section id="skills">
+    <div class="section-bg-glow purple"></div>
+    <div class="section-label">MY SKILLS</div>
+    <h2 class="section-heading reveal">Technologies I <span class="grad-text">Work With</span></h2>
+
+    <div class="skills-grid">
+      <!-- Each skill card -->
+      <div class="skill-card reveal-card magnetic" data-skill="html" style="--clr:#e34f26">
+        <div class="skill-logo"><i class="fab fa-html5"></i></div>
+        <div class="skill-name">HTML5</div>
+        <div class="skill-glow"></div>
+      </div>
+      <div class="skill-card reveal-card magnetic" data-skill="css" style="--clr:#264de4">
+        <div class="skill-logo"><i class="fab fa-css3-alt"></i></div>
+        <div class="skill-name">CSS3</div>
+        <div class="skill-glow"></div>
+      </div>
+      <div class="skill-card reveal-card magnetic" data-skill="js" style="--clr:#f7df1e">
+        <div class="skill-logo"><i class="fab fa-js-square"></i></div>
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-glow"></div>
+      </div>
+      <div class="skill-card reveal-card magnetic" data-skill="python" style="--clr:#3776ab">
+        <div class="skill-logo"><i class="fab fa-python"></i></div>
+        <div class="skill-name">Python</div>
+        <div class="skill-glow"></div>
+      </div>
+      <div class="skill-card reveal-card magnetic" data-skill="sql" style="--clr:#00b4d8">
+        <div class="skill-logo"><i class="fas fa-database"></i></div>
+        <div class="skill-name">SQL</div>
+        <div class="skill-glow"></div>
+      </div>
+      <div class="skill-card reveal-card magnetic" data-skill="git" style="--clr:#f05032">
+        <div class="skill-logo"><i class="fab fa-git-alt"></i></div>
+        <div class="skill-name">Git</div>
+        <div class="skill-glow"></div>
+      </div>
+      <div class="skill-card reveal-card magnetic learning" data-skill="react" style="--clr:#61dafb">
+        <div class="learning-badge">Learning</div>
+        <div class="skill-logo"><i class="fab fa-react"></i></div>
+        <div class="skill-name">React</div>
+        <div class="skill-glow"></div>
+      </div>
+      <div class="skill-card reveal-card magnetic learning" data-skill="ai" style="--clr:#a855f7">
+        <div class="learning-badge">Learning</div>
+        <div class="skill-logo"><i class="fas fa-brain"></i></div>
+        <div class="skill-name">AI/ML</div>
+        <div class="skill-glow"></div>
+      </div>
+    </div>
+
+    <!-- Skill Modal -->
+    <div id="skill-modal" class="skill-modal-overlay">
+      <div class="skill-modal-box">
+        <button class="skill-modal-close" id="skill-modal-close"><i class="fas fa-times"></i></button>
+        <div class="sm-icon" id="sm-icon"></div>
+        <h3 id="sm-title"></h3>
+        <p id="sm-desc"></p>
+        <div class="sm-section-title">Projects Used In</div>
+        <div id="sm-projects" class="sm-tags"></div>
+        <div class="sm-section-title">Concepts Known</div>
+        <div id="sm-concepts" class="sm-tags"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ PROJECTS SECTION ════════════════════ -->
+<section id="projects">
+  <div class="section-bg-glow blue"></div>
+  <div class="section-label">MY WORK</div>
+  <h2 class="section-heading reveal">
+    Featured <span class="grad-text">Projects</span>
+  </h2>
+
+  <div class="projects-carousel-wrap">
+
+    <button class="carousel-btn prev" id="prev-btn">
+      <i class="fas fa-chevron-left"></i>
+    </button>
+
+    <div class="projects-carousel" id="proj-carousel">
+
+      <div class="project-card magnetic" data-proj="0" style="--acc:#a855f7">
+        <div class="proj-status">Featured</div>
+        <div class="proj-preview"><i class="fas fa-brain proj-icon"></i></div>
+        <div class="proj-info">
+          <h3>Smart AI Study Assistant</h3>
+          <p>A modern AI-inspired productivity web app with study planning, focus timer, and animated dashboard UI.</p>
+          <div class="proj-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="proj-btns">
+            <a href="#" class="proj-btn live">Live Demo</a>
+            <a href="#" class="proj-btn git"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <div class="proj-glow"></div>
+      </div>
+
+      <div class="project-card magnetic" data-proj="1" style="--acc:#06b6d4">
+        <div class="proj-status">Completed</div>
+        <div class="proj-preview"><i class="fas fa-cloud-sun proj-icon"></i></div>
+        <div class="proj-info">
+          <h3>Weather Dashboard</h3>
+          <p>Real-time weather app with animated visuals, geolocation API, and beautiful data presentation.</p>
+          <div class="proj-tags">
+            <span>HTML</span><span>CSS</span><span>JS API</span>
+          </div>
+          <div class="proj-btns">
+            <a href="#" class="proj-btn live">Live Demo</a>
+            <a href="#" class="proj-btn git"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <div class="proj-glow"></div>
+      </div>
+
+      <div class="project-card magnetic" data-proj="2" style="--acc:#f97316">
+        <div class="proj-status">Completed</div>
+        <div class="proj-preview"><i class="fas fa-shopping-cart proj-icon"></i></div>
+        <div class="proj-info">
+          <h3>Modern E-Commerce UI</h3>
+          <p>Amazon-inspired e-commerce frontend with cart animations, product filters and responsive design.</p>
+          <div class="proj-tags">
+            <span>HTML</span><span>CSS</span><span>JavaScript</span>
+          </div>
+          <div class="proj-btns">
+            <a href="#" class="proj-btn live">Live Demo</a>
+            <a href="#" class="proj-btn git"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <div class="proj-glow"></div>
+      </div>
+
+      <div class="project-card magnetic" data-proj="3" style="--acc:#22c55e">
+        <div class="proj-status">In Progress</div>
+        <div class="proj-preview"><i class="fas fa-laptop-code proj-icon"></i></div>
+        <div class="proj-info">
+          <h3>Animated Portfolio</h3>
+          <p>This very portfolio – built from scratch with futuristic design, custom animations, and modern UI.</p>
+          <div class="proj-tags">
+            <span>HTML</span><span>CSS</span><span>JS</span>
+          </div>
+          <div class="proj-btns">
+            <a href="#" class="proj-btn live">Live Demo</a>
+            <a href="#" class="proj-btn git"><i class="fab fa-github"></i> GitHub</a>
+          </div>
+        </div>
+        <div class="proj-glow"></div>
+      </div>
+    </div>
+
+    <button class="carousel-btn next" id="next-btn">
+      <i class="fas fa-chevron-right"></i>
+    </button>
+  </div>
+  <div class="carousel-dots" id="carousel-dots"></div>
+</section>
+
+  <!-- ════════════════════ CERTIFICATIONS SECTION ════════════════════ -->
+  <section id="certifications">
+    <div class="section-bg-glow purple"></div>
+    <div class="section-label">CREDENTIALS</div>
+    <h2 class="section-heading reveal">Verified <span class="grad-text">Certifications</span></h2>
+
+    <div class="cert-gallery" id="cert-gallery">
+
+      <div class="cert-card reveal-card magnetic" data-cert="0">
+        <div class="cert-verified"><i class="fas fa-check-circle"></i> Verified</div>
+        <div class="cert-issuer"><i class="fas fa-award"></i> MICROSOFT | LINKEDIN</div>
+        <h4>Career Essentials in Generative AI</h4>
+        <div class="cert-meta">
+          <span><i class="fas fa-calendar"></i> MAY 2026</span>
+          <!-- <span><i class="fas fa-id-card"></i> CERT-2023-001</span> -->
+        </div>
+        <a href="https://www.linkedin.com/learning/certificates/beffcfd4ab387e73fa5bf3e3ae5dee52f191ac1f8de7b93ca9427e8afff01965?trk=share_certificate" class="cert-verify-btn">View Credential <i class="fas fa-external-link-alt"></i></a>
+        <div class="cert-glow"></div>
+      </div>
+
+      <div class="cert-card reveal-card magnetic" data-cert="1">
+        <div class="cert-verified"><i class="fas fa-check-circle"></i> Verified</div>
+        <div class="cert-issuer"><i class="fas fa-award"></i> NPTEL | IIT BOMBAY</div>
+        <h4>BASIC LINEAR ALGEBRA</h4>
+        <div class="cert-meta">
+          <span><i class="fas fa-calendar"></i> APRIL 2026</span>
+          <!-- <span><i class="fas fa-id-card"></i> CERT-2023-002</span> -->
+        </div>
+        <a href="https://drive.google.com/file/d/1PDKVqafKl2uKNcUdqaB2K9RIT294On9n/view?usp=sharing" class="cert-verify-btn">View Credential <i class="fas fa-external-link-alt"></i></a>
+        <div class="cert-glow"></div>
+      </div>
+
+      <div class="cert-card reveal-card magnetic" data-cert="2">
+        <div class="cert-verified"><i class="fas fa-check-circle"></i> Verified</div>
+        <div class="cert-issuer"><i class="fas fa-award"></i> Infosys Springboard</div>
+        <h4>CompTIA Cloud+: Cloud Capacity Planning</h4>
+        <div class="cert-meta">
+          <span><i class="fas fa-calendar"></i> MARCH 2026</span>
+          <!-- <span><i class="fas fa-id-card"></i> CERT-2024-003</span> -->
+        </div>
+        <a href="https://drive.google.com/file/d/19H_5eiL90bs0vfePhzkGHH6nsPw82qN9/view?usp=sharing" class="cert-verify-btn">View Credential <i class="fas fa-external-link-alt"></i></a>
+        <div class="cert-glow"></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ════════════════════ HACKATHONS SECTION ════════════════════ -->
+  <section id="hackathons">
+    <div class="section-bg-glow blue"></div>
+    <div class="section-label">ACHIEVEMENTS</div>
+    <h2 class="section-heading reveal">Hackathon <span class="grad-text">Participations</span></h2>
+
+    <div class="hack-vault">
+      <div class="hack-card reveal-card magnetic" style="--hacc:#f59e0b">
+        <div  class="hack-rank winner">✨Short-Listed</div>
+        <h4 >Hacktopus 2025</h4>
+        <p class="hack-problem">AI-powered study assistant that helps students understand concepts through interactive learning and real-time explanations.</p>
+        <div class="hack-stack">
+          <span>Python</span><span>OpenCV</span><span>Flask</span>
+        </div>
+        <div class="hack-links">
+          <a href="#" class="hack-link"><i class="fab fa-github"></i> GitHub</a>
+          <a href="https://drive.google.com/file/d/1CEGBRIjicMjd6WDcsKLo_pOSGx8t_0TD/view?usp=sharing" class="hack-link"><i class="fas fa-certificate"></i> Certificate</a>
+        </div>
+        <div class="hack-glow"></div>
+      </div>
+
+      <div class="hack-card reveal-card magnetic" style="--hacc:#a855f7">
+        <div class="hack-rank finalist">✨Short-Listed</div>
+        <h4>Epoch'26</h4>
+        <p class="hack-problem">Designed a fair redistribution engine ensuring ≥70 LPCD with priority to hospitals & vulnerable zones</p>
+        <div class="hack-stack">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+        <div class="hack-links">
+          <a href="#" class="hack-link"><i class="fab fa-github"></i> GitHub</a>
+          <a href="https://drive.google.com/file/d/1De2-6aHkBHEqxc_POZ7vaHa8ifWGNL7z/view?usp=sharing" class="hack-link"><i class="fas fa-certificate"></i> Certificate</a>
+        </div>
+        <div class="hack-glow"></div>
+      </div>
+
+      <div class="hack-card reveal-card magnetic" style="--hacc:#06b6d4">
+        <div class="hack-rank top10">🎯 Top 10</div>
+        <h4>Hackzion v.3 2026</h4>
+        <p class="hack-problem">Developed TrustNet, a smart solution focused on enhancing digital trust and online safety by helping users identify suspicious or unreliable content/platforms.</p>
+        <div class="hack-stack">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+        <div class="hack-links">
+          <a href="#" class="hack-link"><i class="fab fa-github"></i> GitHub</a>
+          <a href="https://drive.google.com/file/d/1aEuDSq3D-vghK0MqlIAXVnrKY8lRjUQ-/view?usp=sharing" class="hack-link"><i class="fas fa-certificate"></i> Certificate</a>
+        </div>
+        <div class="hack-glow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ════════════════════ CONTACT SECTION ════════════════════ -->
+  <section id="contact">
+    <div class="section-bg-glow"></div>
+    <div class="section-label">GET IN TOUCH</div>
+    <h2 class="section-heading reveal">Let's <span class="grad-text">Connect</span></h2>
+
+    <div class="contact-orbit-wrap">
+      <div class="orbit-center">
+        <div class="orbit-avatar"><i class="fas fa-user-astronaut"></i></div>
+        <div class="orbit-pulse"></div>
+      </div>
+
+      <div class="orbit-ring ring1">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=divyagowda46804@gmail.com&su=Portfolio%20Contact&body=Hello%20Divya," class="orbit-item" style="--angle:0deg">
+          <i class="fas fa-envelope"></i>
+          <span class="orbit-label">Email</span>
+        </a>
+        <a href="https://www.linkedin.com/in/divya-gowda-65923736a?utm_source=share_via&utm_content=profile&utm_medium=member_android" class="orbit-item" style="--angle:90deg">
+          <i class="fab fa-linkedin"></i>
+          <span class="orbit-label">LinkedIn</span>
+        </a>
+        <a href="https://github.com/divyacgowda" class="orbit-item" style="--angle:180deg">
+          <i class="fab fa-github"></i>
+          <span class="orbit-label">GitHub</span>
+        </a>
+        <a href="https://drive.google.com/file/d/1ejahXHOy9w_1RZllk2fGv9pJJQyiJdt9/view?usp=sharing" class="orbit-item" style="--angle:270deg">
+          <i class="fas fa-file-download"></i>
+          <span class="orbit-label">Resume</span>
+        </a>
+      </div>
+    </div>
+    
+<form action="https://formspree.io/f/xjgzywgz" method="POST">
+    <div class="contact-form-wrap reveal">
+      <h3 class="form-heading">Send Me a Message</h3>
+      <div class="contact-form">
+        <div class="form-group">
+          <label for="cf-name"> Your Name</label>
+          <input type="text" id="cf-name" name="name" placeholder="Name" class="form-input"/>
+        </div>
+        <div class="form-group">
+          <label for="cf-email">Your Email</label>
+          <input type="email" id="cf-email" name="email" placeholder="Email" class="form-input"/>
+        </div>
+        <div class="form-group">
+          <label for="cf-msg">Message</label>
+          <textarea id="cf-msg" name="message" placeholder="Your Message" rows="4" class="form-input"></textarea>
+        </div>
+        <button class="btn-send magnetic-btn" id="send-btn">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+       </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>Designed & Built with <span class="heart">♥</span> by <span class="grad-text">Divya Gowda</span></p>
+    <p class="footer-sub">© 2026 All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
